@@ -1,0 +1,7 @@
+name=input("enter the name of the student: ")
+usn=str(input("enter the usn of student: "))
+email=str(input("enter the email: "))
+mobile=str(input("enter the mobile number: "))
+print("USN\t  NAME\t  EMAIL\t  MOBILE ")
+print("*"*50)
+print(""+str(usn)+"\t  "+str(name)+"\t  "+str(email)+"\t   "+str(mobile)+"")
